@@ -6,6 +6,42 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.12.0] - 2026-12-07
+
+### Changed
+
+- **Kirby:**
+  - **Updated to v0.18.0:**
+    - Adjusted UA to increase reward in corner.
+  - **Character Ability:**
+    - Revised:
+
+      > Kirby (2G)
+      >
+      > Charge 1, Hit: Push 2, then **Close 1 or 2**. If the opponent is at the edge of the arena, Draw 2.
+      >
+      > \\\\\\
+      >
+      > Kirby (Exceed Mode)
+      >
+      > Charge 1, Hit: Push 2, then **Close 1 or 2**. If the opponent is at the edge of the arena, **+1 Power and** Draw 2.
+
+      →
+
+      > Kirby (2G)
+      >
+      > Charge 1, Hit: Push 2, then **Close 2**. If the opponent is at the edge of the arena, Draw 2.
+      >
+      > \\\\\\
+      >
+      > Kirby (Exceed Mode)
+      >
+      > If the opponent is at the edge of the arena when you set your attack, +1 Power and +1 Speed.
+      >
+      > Charge 1, Hit: Push 2, then **Close 2**. If the opponent is at the edge of the arena, Draw 2.
+  - **Burning:**
+    - 1/1/3/-/3 → 1/0/2/-/4
+
 ## [0.11.0] - 2026-11-13
 
 ### Changed
