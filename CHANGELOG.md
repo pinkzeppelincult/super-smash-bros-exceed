@@ -6,6 +6,16 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.13.1] - 2026-12-07
+
+### Changed
+
+- **Kirby:**
+  - **Updated to v0.19.1:**
+    - Typo fixes and formatting adjustments.
+  - **Back Kick:**
+    - Range is now correct (1-2 → 1)
+
 ## [0.13.0] - 2026-12-07
 
 ### Changed
