@@ -6,6 +6,61 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.13.0] - 2026-12-07
+
+### Changed
+
+- **Kirby:**
+  - **Updated to v0.19.0:**
+    - Revised to better reward bait-and-punish play.
+  - **Back Kick:**
+    - Reworked.
+
+      > Back Kick
+      >
+      > 1-2/3/7/-/-
+      >
+      > Charge 1, Hit: Gain Advantage.
+
+      →
+
+      > Back Kick
+      >
+      > 1/4/5/-/4
+      >
+      > If you Initiated, +2 Speed.
+      >
+      > Charge 1: +0-1 Range.
+  - **Burning:**
+    - Buffed to flatten reward curve.
+      - 1/0/2/-/4 → 1/2/3/-/4
+      - +3 Power for unclosed spaces → +2 Power for unclosed spaces.
+  - **Inhale:**
+    - Buffed.
+
+      > Charge 1, Hit: Choose one:
+      >
+      > • Push or Pull 3.
+      >
+      > • The opponent discards a random card. If a card was discarded this way, add it to your Gauge.
+
+      →
+
+      > Hit: Push or Pull 2. If the opponent was moved fewer than 2 spaces, add a random card from their hand to your Gauge.
+  - **Snack Time!:**
+    - Renamed → Determined
+    - "After: If you were hit, add this to your Gauge." → "Hit: Gain Advantage."
+  - **Squish Down:**
+    - Removed.
+  - **Snack Time!:**
+    - New boost for Stone Smash, to replace Squish Down.
+
+      > Snack Time! (0F)
+      >
+      > Now: Draw 2.
+      >
+      > Charge 2: If you Initiated, +2 Power and +2 Speed.
+
 ## [0.12.0] - 2026-12-07
 
 ### Changed
