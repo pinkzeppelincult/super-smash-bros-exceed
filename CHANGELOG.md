@@ -6,6 +6,27 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.15.0] - 2026-12-10
+
+### Changed
+
+- **Kirby:**
+  - **Updated to v0.21.0:**
+    - Various refinements.
+  - **Burning:**
+    - Speed 3 → 4.
+  - **Inhale:**
+    - Advancing is no longer optional when choosing to Push or Pull (for simplicity rather than balance reasons: in most board states it makes little to no difference).
+    - Replaced boost with Determined from v0.18.0 (Custom Combo).
+  - **Final Cutter:**
+    - Reverted boost to Oblivious from v0.19.1.
+  - **Hammer Flip:**
+    - New boost:
+
+      > Wall of Pain (1F)
+      >
+      > Advance 1 or 2. Strike.
+
 ## [0.14.0] - 2026-12-09
 
 ### Changed
@@ -15,6 +36,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
     - Rearrange boost kit to improve gameplan resilience.
   - **Air Drop:**
     - Added "Hit: The opponent must discard a random card."
+
     - New boost:
 
       > Desperate (1F)
@@ -31,6 +53,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
       > • Advance up to 1, then Push or Pull 2.
       >
       > • Add a random card from the opponent's hand to your Gauge.
+
     - New boost:
 
       > Shield Stop (0F)

@@ -4,5 +4,5 @@
 | ------------------------------------------------------------------------------------------------------------------ | --------------------- | -------------- | ------------ | -------------- |
 | **[Fox](https://github.com/pinkzeppelincult/super-smash-bros-exceed/tree/main/character-files/fox)**               | Design                | 2025-11-24     | 2025-10-14   | 0.16.0         |
 | **[Jigglypuff](https://github.com/pinkzeppelincult/super-smash-bros-exceed/tree/main/character-files/jigglypuff)** | Design                | 2025-11-09     | 2025-10-26   | 0.7.1          |
-| **[Kirby](https://github.com/pinkzeppelincult/super-smash-bros-exceed/tree/main/character-files/kirby)**           | Design                | 2026-12-09     | 2025-11-15   | 0.20.0         |
+| **[Kirby](https://github.com/pinkzeppelincult/super-smash-bros-exceed/tree/main/character-files/kirby)**           | Design                | 2026-12-10     | 2025-11-15   | 0.21.0         |
 | **[Mario](https://github.com/pinkzeppelincult/super-smash-bros-exceed/tree/main/character-files/mario)**           | Design                | 2025-10-15     | 2025-10-14   | 0.11.0         |
