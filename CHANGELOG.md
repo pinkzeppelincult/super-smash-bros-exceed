@@ -6,6 +6,51 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.14.0] - 2026-12-09
+
+### Changed
+
+- **Kirby:**
+  - **Updated to v0.20.0:**
+    - Rearrange boost kit to improve gameplan resilience.
+  - **Air Drop:**
+    - Added "Hit: The opponent must discard a random card."
+    - New boost:
+
+      > Desperate (1F)
+      >
+      > Now: Strike; both players must Wild Swing. Gain 1 Charge.
+  - **Back Kick:**
+    - Reverted attack changes from 0.19.0.
+    - Replaced boost with Juggle (moved from Inhale).
+  - **Inhale:**
+    - Largely reverted attack changes from 0.19.0:
+
+      > Hit: Choose one:
+      >
+      > • Advance up to 1, then Push or Pull 2.
+      >
+      > • Add a random card from the opponent's hand to your Gauge.
+    - New boost:
+
+      > Shield Stop (0F)
+      >
+      > +2 Armor
+      >
+      > Now: Close 1.
+  - **Final Cutter:**
+    - Boost renamed to Unbothered, now grants "Hit: Gain Advantage" instead of +1 Speed.
+  - **Hammer Flip:**
+    - Boost adjusted:
+
+      > Wall of Pain (1F)
+      >
+      > Now: Strike.
+      >
+      > You cannot be Pushed or Pulled.
+      >
+      > The opponent cannot move past you.
+
 ## [0.13.1] - 2026-12-07
 
 ### Changed
@@ -101,7 +146,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
       >
       > Kirby (Exceed Mode)
       >
-      > If the opponent is at the edge of the arena when you set your attack, +1 Power and +1 Speed.
+      > **If the opponent is at the edge of the arena when you set your attack, +1 Power and +1 Speed.**
       >
       > Charge 1, Hit: Push 2, then **Close 2**. If the opponent is at the edge of the arena, Draw 2.
   - **Burning:**
